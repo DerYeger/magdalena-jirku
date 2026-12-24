@@ -116,33 +116,30 @@ const groups: Group[] = [
 ]
 ---
 
-<Project title='Client Projects' subtitle='2023 - 2026'>
+<Project title="Client Projects" subtitle="2023 - 2026">
   <ProjectBody>
-    <div class='flex flex-col gap-16'>
-      <div class='text-justify'>
-        During my time at nexxar and Paradots, I had the opportunity to work on
-        the animation on several projects, including annual/sustainability
-        reports, explainer videos, and social media assets. These reports have
-        been officially published and are publicly accessible. Each project was
-        developed in close collaboration with the team and the client to create
-        a high-quality and visually compelling report. Below are links to a
-        selection of projects for which I did the animation.
+    <div class="flex flex-col gap-16">
+      <div class="text-justify">
+        During my time at nexxar and Paradots, I had the opportunity to work on the animation on
+        several projects, including annual/sustainability reports, explainer videos, and social
+        media assets. These reports have been officially published and are publicly accessible. Each
+        project was developed in close collaboration with the team and the client to create a
+        high-quality and visually compelling report. Below are links to a selection of projects for
+        which I did the animation.
       </div>
-      <div class='grid sm:grid-cols-2 justify-center gap-y-16 gap-x-4'>
-        {
-          groups.map((group) => (
-            <div class='flex flex-col gap-4 sm:items-center'>
-              <div class='font-bold'>{group.name}</div>
-              {group.projects.map((project) => (
-                <div>
-                  <a href={project.link} target='_blank' rel='norefferer'>
-                    {project.name}
-                  </a>
-                </div>
-              ))}
-            </div>
-          ))
-        }
+      <div class="grid justify-center gap-x-4 gap-y-16 sm:grid-cols-2">
+        {groups.map((group) => (
+          <div class="flex flex-col gap-4 sm:items-center">
+            <div class="font-bold">{group.name}</div>
+            {group.projects.map((project) => (
+              <div>
+                <a href={project.link} target="_blank" rel="norefferer">
+                  {project.name}
+                </a>
+              </div>
+            ))}
+          </div>
+        ))}
       </div>
     </div>
   </ProjectBody>

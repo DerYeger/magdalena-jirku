@@ -1,9 +1,8 @@
 ---
-import Image from 'astro/components/Image.astro'
-
 import Project from '@components/Project.astro'
 import ProjectBody from '@components/ProjectBody.astro'
 import type { GalleryImage } from '@composables/types'
+import Image from 'astro/components/Image.astro'
 
 const image = await import('@assets/projects/jotunheim-is-calling-final.png')
 
@@ -27,10 +26,10 @@ const images: GalleryImage[] = [
   <ProjectBody images={images}>
     <Image src={image.default} format="webp" alt="Jotunheim Is Calling" />
     <span class="text-justify">
-      This was my very first university project while studying at SAE Institute Vienna.
-      I had to create an environment based on the concept art technique.
-      I was always fascinated by the Norse mythology, so I chose one of the nine realms, Jotunheim.
-      Through a series of developmental steps, the artwork evolves from rough sketches to a fully realized version.
+      This was my very first university project while studying at SAE Institute Vienna. I had to
+      create an environment based on the concept art technique. I was always fascinated by the Norse
+      mythology, so I chose one of the nine realms, Jotunheim. Through a series of developmental
+      steps, the artwork evolves from rough sketches to a fully realized version.
     </span>
   </ProjectBody>
 </Project>

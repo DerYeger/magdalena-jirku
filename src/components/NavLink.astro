@@ -16,10 +16,7 @@ const isSub = typeof href === 'string' && path.startsWith(href)
 const isActive = isExact || (!isHome && isSub)
 ---
 
-<a
-  href={href}
-  class:list={['nav-link relative text-black!', { active: isActive }]}
->
+<a href={href} class:list={['nav-link relative text-black!', { active: isActive }]}>
   <slot />
 </a>
 

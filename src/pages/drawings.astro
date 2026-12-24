@@ -1,8 +1,8 @@
 ---
 import Gallery from '@components/Gallery.vue'
 import { useDrawingsGallery } from '@composables/gallery'
-import MainLayout from '@layouts/MainLayout.astro'
 import type { GalleryImage } from '@composables/types'
+import MainLayout from '@layouts/MainLayout.astro'
 
 const images: GalleryImage[] = await useDrawingsGallery()
 ---
